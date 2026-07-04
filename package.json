@@ -1,0 +1,29 @@
+{
+  "name": "wazer-multi-userbot",
+  "version": "5.1.0",
+  "description": "Wazer Multi-Userbot Manager - Multiple Accounts, 8x Keep-Alive, Auto-Reconnect, Persistent Sessions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "telegram": "^2.8.1",
+    "node-fetch": "^2.6.9"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "telegram",
+    "userbot",
+    "multi-account",
+    "spam",
+    "wazer",
+    "keep-alive",
+    "auto-reconnect",
+    "persistent"
+  ],
+  "author": "Wazer",
+  "license": "MIT"
+}
